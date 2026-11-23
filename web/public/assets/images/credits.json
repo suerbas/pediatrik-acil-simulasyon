@@ -1,93 +1,212 @@
 {
- "oto_aom_bombe.jpg": {
-  "title": "Acute Otitis Media Stage of Resolution.jpg",
-  "author": "Michael Hawke MD",
-  "license": "CC BY 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Acute_Otitis_Media_Stage_of_Resolution.jpg"
- },
- "oto_seroz_efuzyon.jpg": {
-  "title": "Adult Serous Otitis Media.jpg",
-  "author": "Michael Hake MD",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Adult_Serous_Otitis_Media.jpg"
- },
- "kulak_otore.jpg": {
-  "title": "Otite moyenne perforée.jpg",
-  "author": "Gzzz",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Otite_moyenne_perfor%C3%A9e.jpg"
- },
- "kulak_eksterna.jpg": {
-  "title": "Otitis externa.jpg",
-  "author": "Klaus D. Peter, Wiehl, Germany",
-  "license": "CC BY 3.0 de",
-  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
-  "source": "https://commons.wikimedia.org/wiki/File:Otitis_externa.jpg"
- },
- "kulak_postaurikuler.jpg": {
-  "title": "Mastoiditis1.jpg",
-  "author": "B. Welleschik",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "source": "https://commons.wikimedia.org/wiki/File:Mastoiditis1.jpg"
- },
- "dokuntu_yanak_dantel.jpg": {
-  "title": "Fifth disease cropped.jpg",
-  "author": "Andrew Kerr (türev: Berita)",
-  "license": "Public domain",
-  "licenseUrl": "",
-  "source": "https://commons.wikimedia.org/wiki/File:Fifth_disease_cropped.jpg"
- },
- "dokuntu_govde_pembe.jpg": {
-  "title": "Sestamalattia.JPG",
-  "author": "Emiliano Burzagli",
-  "license": "Public domain",
-  "licenseUrl": "",
-  "source": "https://commons.wikimedia.org/wiki/File:Sestamalattia.JPG"
- },
- "dokuntu_el_vezikul.jpg": {
-  "title": "Hand foot and mouth disease.JPG",
-  "author": "Gzzz",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Hand_foot_and_mouth_disease.JPG"
- },
- "dokuntu_govde_vezikul.jpg": {
-  "title": "Ploketes d' aiwe dj3 costé.jpg",
-  "author": "Lucyin",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Ploketes_d%27_aiwe_dj3_cost%C3%A9.jpg"
- },
- "dokuntu_sirt_zimpara.jpg": {
-  "title": "Scarlet fever 2.jpg",
-  "author": "Alicia Williams",
-  "license": "CC BY 2.5",
-  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
-  "source": "https://commons.wikimedia.org/wiki/File:Scarlet_fever_2.jpg"
- },
- "agiz_bukkal_beyaz_nokta.jpg": {
-  "title": "Koplik spots, measles 6111 lores.jpg",
-  "author": "CDC",
-  "license": "Public domain",
-  "licenseUrl": "",
-  "source": "https://commons.wikimedia.org/wiki/File:Koplik_spots,_measles_6111_lores.jpg"
- },
- "dokuntu_yuz_govde_konfluent.jpg": {
-  "title": "RougeoleDP.jpg",
-  "author": "CDC/NIP/Barbara Rice",
-  "license": "Public domain",
-  "licenseUrl": "",
-  "source": "https://commons.wikimedia.org/wiki/File:RougeoleDP.jpg"
- },
- "dokuntu_el_makulopapuler.jpg": {
-  "title": "Amoxycillin rash in infectious mononucleosis.jpg",
-  "author": "RainbowKatie",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Amoxycillin_rash_in_infectious_mononucleosis.jpg"
- }
+  "oto_aom_bombe.jpg": {
+    "title": "Acute Otitis Media Stage of Resolution.jpg",
+    "author": "Michael Hawke MD",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Acute_Otitis_Media_Stage_of_Resolution.jpg"
+  },
+  "oto_seroz_efuzyon.jpg": {
+    "title": "Adult Serous Otitis Media.jpg",
+    "author": "Michael Hake MD",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Adult_Serous_Otitis_Media.jpg"
+  },
+  "kulak_otore.jpg": {
+    "title": "Otite moyenne perforée.jpg",
+    "author": "Gzzz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Otite_moyenne_perfor%C3%A9e.jpg"
+  },
+  "kulak_eksterna.jpg": {
+    "title": "Otitis externa.jpg",
+    "author": "Klaus D. Peter, Wiehl, Germany",
+    "license": "CC BY 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Otitis_externa.jpg"
+  },
+  "kulak_postaurikuler.jpg": {
+    "title": "Mastoiditis1.jpg",
+    "author": "B. Welleschik",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mastoiditis1.jpg"
+  },
+  "dokuntu_yanak_dantel.jpg": {
+    "title": "Fifth disease cropped.jpg",
+    "author": "Andrew Kerr (türev: Berita)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Fifth_disease_cropped.jpg"
+  },
+  "dokuntu_govde_pembe.jpg": {
+    "title": "Sestamalattia.JPG",
+    "author": "Emiliano Burzagli",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Sestamalattia.JPG"
+  },
+  "dokuntu_el_vezikul.jpg": {
+    "title": "Hand foot and mouth disease.JPG",
+    "author": "Gzzz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand_foot_and_mouth_disease.JPG"
+  },
+  "dokuntu_govde_vezikul.jpg": {
+    "title": "Ploketes d' aiwe dj3 costé.jpg",
+    "author": "Lucyin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ploketes_d%27_aiwe_dj3_cost%C3%A9.jpg"
+  },
+  "dokuntu_sirt_zimpara.jpg": {
+    "title": "Scarlet fever 2.jpg",
+    "author": "Alicia Williams",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Scarlet_fever_2.jpg"
+  },
+  "agiz_bukkal_beyaz_nokta.jpg": {
+    "title": "Koplik spots, measles 6111 lores.jpg",
+    "author": "CDC",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Koplik_spots,_measles_6111_lores.jpg"
+  },
+  "dokuntu_yuz_govde_konfluent.jpg": {
+    "title": "RougeoleDP.jpg",
+    "author": "CDC/NIP/Barbara Rice",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:RougeoleDP.jpg"
+  },
+  "dokuntu_el_makulopapuler.jpg": {
+    "title": "Amoxycillin rash in infectious mononucleosis.jpg",
+    "author": "RainbowKatie",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amoxycillin_rash_in_infectious_mononucleosis.jpg"
+  },
+  "cxr_lobar_pneumonia.png": {
+    "title": "File:X-ray of lobar pneumonia.jpg",
+    "author": "Mikael Häggström, M.D.",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:X-ray_of_lobar_pneumonia.jpg"
+  },
+  "cxr_pleural_effusion.png": {
+    "title": "File:Pleural effusion.jpg",
+    "author": "InvictaHOG",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Pleural_effusion.jpg"
+  },
+  "cxr_pneumothorax.png": {
+    "title": "File:Pneumothorax CXR.jpg",
+    "author": "Clinical Cases",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Pneumothorax_CXR.jpg"
+  },
+  "cxr_atypical_pneumonia.png": {
+    "title": "File:X-ray of bronchopneumonia.png",
+    "author": "Franquet T., Chung J.H.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:X-ray_of_bronchopneumonia.png"
+  },
+  "cxr_normal.png": {
+    "title": "File:Chest Xray PA 3-8-2010.png",
+    "author": "Stillwaterising",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Chest_Xray_PA_3-8-2010.png"
+  },
+  "adbg_air_fluid.png": {
+    "title": "File:Upright X-ray demonstrating small bowel obstruction.jpg",
+    "author": "James Heilman, MD",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Upright_X-ray_demonstrating_small_bowel_obstruction.jpg"
+  },
+  "adbg_fecal_impaction.png": {
+    "title": "File:LargeBowelObsUp2008.jpg",
+    "author": "James Heilman, MD",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:LargeBowelObsUp2008.jpg"
+  },
+  "neck_steeple_sign.png": {
+    "title": "File:Croup steeple sign.jpg",
+    "author": "Frank Gaillard",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Croup_steeple_sign.jpg"
+  },
+  "neck_retropharyngeal.png": {
+    "title": "File:Retroabscess10.JPG",
+    "author": "James Heilman, MD",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Retroabscess10.JPG"
+  },
+  "usg_intussusception.png": {
+    "title": "File:Ultrasound of target sign in intussusception of the right bowel.png",
+    "author": "Cerevisae",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ultrasound_of_target_sign_in_intussusception_of_the_right_bowel.png"
+  },
+  "usg_appendicitis.png": {
+    "title": "File:Appendicitis ultrasound.png",
+    "author": "Borbély Márton",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Appendicitis_ultrasound.png"
+  },
+  "corneal_abrasion.png": {
+    "title": "File:Corneal Abrasion with Fluorescein Staining.jpg",
+    "author": "James Heilman, MD",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corneal_Abrasion_with_Fluorescein_Staining.jpg"
+  },
+  "ecg_svt.png": {
+    "title": "File:SVT Lead II-2.JPG",
+    "author": "James Heilman, MD",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:SVT_Lead_II-2.JPG"
+  },
+  "ecg_normal.png": {
+    "title": "File:Normal ECG with 12 leads.jpg",
+    "author": "Jmarchn",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Normal_ECG_with_12_leads.jpg"
+  },
+  "ecg_long_qtc.png": {
+    "title": "File:Ecgqt.png",
+    "author": "Rho",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Ecgqt.png"
+  },
+  "adbg_button_battery.png": {
+    "title": "File:Coin esophagus.jpg",
+    "author": "Isidro Ruiz, MD",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coin_esophagus.jpg"
+  },
+  "ecg_tca.png": {
+    "title": "File:Electrocardiogram of Ventricular Tachycardia.png",
+    "author": "Ksheka",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Electrocardiogram_of_Ventricular_Tachycardia.png"
+  }
 }
