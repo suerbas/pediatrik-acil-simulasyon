@@ -180,6 +180,8 @@ CASES = [
                     {
                         "text": "Otoskopiyle timpanik membranı değerlendirmek, kulak arkasındaki kemik çıkıntıda ödem, eritem, hassasiyet ve sulkus silinmesini dikkatlice muayene etmek",
                         "is_correct": True,
+                        "image": "assets/images/kulak_postaurikuler.jpg",
+                        "image_caption": "Klinik görünüm (örnek görüntü): Kulak arkasında eritemli şişlik, sulkusun silinmesi ve kulak kepçesinin öne itilmesi",
                         "explanation": "Kulak arkası enfeksiyon bulguları ve kepçe protrüzyonu olan çocukta orta kulak zarı ve retroauriküler kemik çıkıntı eş zamanlı incelenmelidir.",
                         "new_finding": "Vital Bulgular: Ateş 39.2°C, KTA 134/dk, SS 26/dk, SpO2 %98. Muayene: Sol kulak kepçesi öne-aşağı itilmiş, kulak arkasında eritemli ve aşırı hassas ödem mevcut, sulkus silinmiş; sol kulak zarı bombe ve hiperemik."
                     },

@@ -375,6 +375,8 @@ CASES = [
                     {
                         "text": "Tragus ve kulak kepçesine basıyla ağrıyı, kulak arkasını ve yüz sinirini değerlendirmek; otoskopiyle kulak yolu ve kulak zarını incelemek",
                         "is_correct": True,
+                        "image": "assets/images/kulak_eksterna.jpg",
+                        "image_caption": "Klinik görünüm (örnek görüntü): Dış kulak yolu girişinde ödem, eritem ve nemli debris",
                         "explanation": "Tragus ve kepçe hareketiyle artan ağrı dış kulak yoluna işaret eder. Kulak arkası ve yüz siniri muayenesi yayılım ve komplikasyonları dışlar. Kulak zarının durumu damla seçimini belirler.",
                         "new_finding": "Vital Bulgular: Ateş 36.8°C, KTA 88/dk. Sağ tragusa bası ve kulak kepçesinin çekilmesi belirgin ağrılı. Dış kulak yolu ödemli ve eritemli, lümen yaklaşık %50 daralmış, beyaz-sarı nemli debris var. Debris nazikçe temizlendikten sonra kulak zarı sağlam ve normal görünümde. Kulak arkası normal, kepçede selülit yok, yüz siniri fonksiyonları normal. Periauriküler küçük hassas lenf nodu."
                     },

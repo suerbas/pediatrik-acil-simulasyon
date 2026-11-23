@@ -314,6 +314,8 @@ CASES = [
                     {
                         "text": "Otoskop ile timpanik membranın bombeleşme, hiperemi ve ışık refleksini incelemek, postauriküler bölgeyi ve meninks irritasyon bulgularını kontrol etmek",
                         "is_correct": True,
+                        "image": "assets/images/oto_aom_bombe.jpg",
+                        "image_caption": "Otoskopi (örnek görüntü): Hiperemik, opak ve dışa doğru bombeleşmiş kulak zarı; zar arkasında pürülan sıvı",
                         "explanation": "Orta kulak patolojilerinde en spesifik muayene bulgusu timpanik membranda bombeleşmedir; ayrıca kulak arkası şişlik/hassasiyet ve meninks irritasyon bulguları mutlaka kontrol edilmelidir.",
                         "new_finding": "Vital Bulgular: Ateş 39.0°C, KTA 130/dk, SS 28/dk. Sağ timpanik membran ileri derecede hiperemik, opak ve dışa doğru belirgin bombeleşmiş; ışık refleksi kaybolmuş, perforasyon veya otore yok. Sol kulak zarı doğal. Postauriküler eritem, ödem veya fluktuasyon yok, kulak kepçesi normal konumda, ense sertliği yok.",
                     },

@@ -1211,6 +1211,9 @@ GREEN_CASES_PART6 = [{'id': 'Y51',
                          {'text': 'Havayolu açıklığını, tonsil ve uvula görünümünü, servikal lenf nodlarının yerini, '
                                   'karaciğer ve dalak boyutunu ve döküntünün özelliğini değerlendirmek',
                           'is_correct': True,
+                          'image': 'assets/images/dokuntu_el_makulopapuler.jpg',
+                          'image_caption': 'Klinik görünüm (örnek görüntü): Birleşme eğilimli makülopapüler döküntü '
+                                           '(el içi)',
                           'explanation': 'Lenf nodlarının ön veya arka zincirde olması, organomegali ve tonsil '
                                          'büyüklüğü ayırıcı tanıda ve havayolu riskinin değerlendirilmesinde '
                                          'belirleyicidir.',

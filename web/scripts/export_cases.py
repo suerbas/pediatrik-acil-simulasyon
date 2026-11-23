@@ -61,8 +61,20 @@ def web_text(value):
     if isinstance(value, list):
         return [web_text(v) for v in value]
     if isinstance(value, dict):
-        return {k: (v if k in ("id", "image") else web_text(v)) for k, v in value.items()}
+        return {k: (v if k in ("id", "image", "imageCredit") else web_text(v)) for k, v in value.items()}
     return value
+
+
+CREDITS_PATH = os.path.join(ROOT, "assets", "images", "credits.json")
+CREDITS = json.load(open(CREDITS_PATH, encoding="utf-8")) if os.path.exists(CREDITS_PATH) else {}
+
+
+def image_credit(path: str):
+    """Açık lisanslı görsellerin atıf bilgisi (yazar, lisans, kaynak sayfası)."""
+    c = CREDITS.get(os.path.basename(path))
+    if not c:
+        return None
+    return {k: c.get(k, "") for k in ("author", "license", "licenseUrl", "source")}
 
 
 def export_case(case: dict) -> dict:
@@ -81,6 +93,9 @@ def export_case(case: dict) -> dict:
                 if opt.get("image"):
                     o["image"] = opt["image"]
                     o["imageCaption"] = opt.get("image_caption", "Tetkik Bulgusu")
+                    credit = image_credit(opt["image"])
+                    if credit:
+                        o["imageCredit"] = credit
             else:
                 o = {
                     "text": opt["text"],

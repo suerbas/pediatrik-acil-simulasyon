@@ -1014,6 +1014,8 @@ CASES = [
                             "cildi, mukozaları, akciğer oskültasyonunu ve serebellar dengeyi muayene etmek"
                         ),
                         "is_correct": True,
+                        "image": "assets/images/dokuntu_govde_vezikul.jpg",
+                        "image_caption": "Klinik görünüm (örnek görüntü): Gövdede farklı evrelerde (makül, papül, vezikül, kabuk) dağınık lezyonlar",
                         "explanation": (
                             "Yüksek bulaştırıcılığa sahip veziküler döküntülü hastalar bekleme salonundan "
                             "derhal izole odaya alınmalı; lezyonların dağılımı/evreleri ile olası "

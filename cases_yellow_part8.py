@@ -564,6 +564,9 @@ YELLOW_CASES_PART8 = [{'id': 'S71',
                          {'text': 'Bebeği hemen tek kişilik odada solunum izolasyonuna almak, personele N95 maske '
                                   'taktırmak; vital bulgular, SpO2 ve hidrasyonu değerlendirmek',
                           'is_correct': True,
+                          'image': 'assets/images/dokuntu_yuz_govde_konfluent.jpg',
+                          'image_caption': 'Klinik görünüm (örnek görüntü): Yüz ve gövdede birleşme eğiliminde '
+                                           'makülopapüler döküntü',
                           'explanation': 'Bu tablo hava yoluyla bulaşan bir enfeksiyonu düşündürür ve bekleme '
                                          'alanındaki aşısız bebekler için risklidir. Solunum sıkıntısı ve hidrasyon '
                                          'durumu tedavi önceliklerini belirler.',

@@ -494,6 +494,8 @@ CASES = [
                     {
                         "text": "Bebeği hemen tek kişilik odada solunum izolasyonuna almak, personele N95 maske taktırmak; vital bulgular, SpO2 ve hidrasyonu değerlendirmek",
                         "is_correct": True,
+                        "image": "assets/images/dokuntu_yuz_govde_konfluent.jpg",
+                        "image_caption": "Klinik görünüm (örnek görüntü): Yüz ve gövdede birleşme eğiliminde makülopapüler döküntü",
                         "explanation": "Bu tablo hava yoluyla bulaşan bir enfeksiyonu düşündürür ve bekleme alanındaki aşısız bebekler için risklidir. Solunum sıkıntısı ve hidrasyon durumu tedavi önceliklerini belirler.",
                         "new_finding": "Ateş 39.4°C, KTA 168/dk, SS 62/dk, SpO2 %89 (oda havası), KDZ 3 sn. İnterkostal çekilme, burun kanadı solunumu. Yüz ve gövdede birleşme eğiliminde, kahverengiye dönen makülopapüler döküntü. Gözler kızarık, çapaklı. Dudaklar kuru, ağız içinde yaygın kızarıklık. Sağ akciğerde ince raller ve bronşiyal ses. Bilinç açık, irritabl."
                     },

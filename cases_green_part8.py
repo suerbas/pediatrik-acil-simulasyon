@@ -422,6 +422,9 @@ GREEN_CASES_PART8 = [{'id': 'Y71',
                          {'text': 'Tragus ve kulak kepçesine basıyla ağrıyı, kulak arkasını ve yüz sinirini '
                                   'değerlendirmek; otoskopiyle kulak yolu ve kulak zarını incelemek',
                           'is_correct': True,
+                          'image': 'assets/images/kulak_eksterna.jpg',
+                          'image_caption': 'Klinik görünüm (örnek görüntü): Dış kulak yolu girişinde ödem, eritem ve '
+                                           'nemli debris',
                           'explanation': 'Tragus ve kepçe hareketiyle artan ağrı dış kulak yoluna işaret eder. Kulak '
                                          'arkası ve yüz siniri muayenesi yayılım ve komplikasyonları dışlar. Kulak '
                                          'zarının durumu damla seçimini belirler.',
@@ -952,6 +955,9 @@ GREEN_CASES_PART8 = [{'id': 'Y71',
              'options': [{'text': 'Döküntünün dokusunu, dağılımını ve basmakla solmasını, ağız içini, dili, farenksi, '
                                   'boyun lenf nodlarını, el-ayakları ve perfüzyonu sistematik olarak değerlendirmek',
                           'is_correct': True,
+                          'image': 'assets/images/dokuntu_sirt_zimpara.jpg',
+                          'image_caption': 'Klinik görünüm (örnek görüntü): Sırtta yaygın, ince papüler, zımpara '
+                                           'kâğıdı dokusunda kırmızı döküntü',
                           'explanation': 'Döküntünün özellikleri (doku, dağılım, solma) ile ağız-dil bulguları ayırıcı '
                                          'tanının temelidir. Perfüzyon ve genel görünüm toksik tabloları dışlamak için '
                                          'gereklidir.',
@@ -1095,6 +1101,9 @@ GREEN_CASES_PART8 = [{'id': 'Y71',
                          {'text': 'Çocuğu ve aileyi maskeyle hemen ayrı, kapalı bir odaya almak; hidrasyon, solunum, '
                                   'kulak, ağız içi ve göz bulgularını muayene etmek',
                           'is_correct': True,
+                          'image': 'assets/images/agiz_bukkal_beyaz_nokta.jpg',
+                          'image_caption': 'Ağız içi (örnek görüntü): Alt azı dişleri hizasında yanak mukozasında '
+                                           'kırmızı zemin üzerinde beyaz noktalar',
                           'explanation': 'Hava yoluyla bulaşan ateşli döküntülü hastalık şüphesinde ilk adım '
                                          'izolasyondur. Muayenede komplikasyonlar (pnömoni, otit, dehidratasyon, '
                                          'ensefalit) ve tanısal ağız bulguları aranır.',

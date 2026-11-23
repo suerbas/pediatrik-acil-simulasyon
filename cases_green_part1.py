@@ -344,6 +344,9 @@ GREEN_CASES_PART1 = [{'id': 'Y01',
              'options': [{'text': 'Otoskop ile timpanik membranın bombeleşme, hiperemi ve ışık refleksini incelemek, '
                                   'postauriküler bölgeyi ve meninks irritasyon bulgularını kontrol etmek',
                           'is_correct': True,
+                          'image': 'assets/images/oto_aom_bombe.jpg',
+                          'image_caption': 'Otoskopi (örnek görüntü): Hiperemik, opak ve dışa doğru bombeleşmiş kulak '
+                                           'zarı; zar arkasında pürülan sıvı',
                           'explanation': 'Orta kulak patolojilerinde en spesifik muayene bulgusu timpanik membranda '
                                          'bombeleşmedir; ayrıca kulak arkası şişlik/hassasiyet ve meninks irritasyon '
                                          'bulguları mutlaka kontrol edilmelidir.',
@@ -976,6 +979,9 @@ GREEN_CASES_PART1 = [{'id': 'Y01',
              'options': [{'text': 'Yanaklardaki malar eritemi, ağız çevresi solukluğunu ve ekstremitelerdeki retiküler '
                                   'döküntüyü inceleyip bilinen hemolitik anemi veya gebe temasını sorgulamak',
                           'is_correct': True,
+                          'image': 'assets/images/dokuntu_yanak_dantel.jpg',
+                          'image_caption': 'Klinik görünüm (örnek görüntü): Yanaklarda parlak kırmızı eritem, gövde ve '
+                                           'kollarda dantelvari döküntü',
                           'explanation': 'Karakteristik iki evreli döküntü paterni klinik tanıyı yönlendirir; etkenin '
                                          'eritroid öncüllere tropizmi nedeniyle kronik hemolitik anemi ve ev içi '
                                          'gebelik teması mutlaka sorgulanmalıdır.',
@@ -1142,6 +1148,9 @@ GREEN_CASES_PART1 = [{'id': 'Y01',
                          {'text': 'Yaşamsal bulgular, genel görünüm, ön fontanel, yumuşak damaktaki eritematöz '
                                   'papüller ve gövdedeki döküntünün basmakla solma özelliğini değerlendirmek',
                           'is_correct': True,
+                          'image': 'assets/images/dokuntu_govde_pembe.jpg',
+                          'image_caption': 'Klinik görünüm (örnek görüntü): Gövdede basmakla solan, küçük gül pembesi '
+                                           'makülopapüler döküntü',
                           'explanation': 'Üç günlük yüksek ateşin kriz şeklinde düşmesi, bebeğin aktif/huzurlu '
                                          'görünümü ve gövdeden başlayan basmakla solan makülopapüler döküntü '
                                          'karakteristik viral ekzantem seyrini gösterir.',
@@ -1306,6 +1315,9 @@ GREEN_CASES_PART1 = [{'id': 'Y01',
                                   'vezikülleri, hidrasyon durumunu ve miyokloni/ataksi gibi nörolojik bulguları '
                                   'değerlendirmek',
                           'is_correct': True,
+                          'image': 'assets/images/dokuntu_el_vezikul.jpg',
+                          'image_caption': 'Klinik görünüm (örnek görüntü): Avuç içi ve parmaklarda eritem haleli, '
+                                           'eliptik gri-beyaz veziküller',
                           'explanation': 'Karakteristik oral ve akral vezikül dağılımı tanıyı yönlendirir; ağrılı '
                                          'yutma nedeniyle hidrasyon durumu ve nadir santral sinir sistemi tutulumu '
                                          'bulguları mutlaka kontrol edilmelidir.',

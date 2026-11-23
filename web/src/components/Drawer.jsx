@@ -135,7 +135,7 @@ export default function Drawer({ caseId, onClose, onSolved }) {
       if (opt.finding) {
         setLogs((l) => [
           ...l,
-          { step: stepIdx, stage: step.title, finding: opt.finding, image: opt.image, caption: opt.imageCaption },
+          { step: stepIdx, stage: step.title, finding: opt.finding, image: opt.image, caption: opt.imageCaption, credit: opt.imageCredit },
         ])
       }
       setStepIdx((i) => i + 1)
@@ -247,7 +247,21 @@ export default function Drawer({ caseId, onClose, onSolved }) {
                       {log.image && (
                         <figure className="log-figure">
                           <img src={`/${log.image}`} alt={log.caption} loading="lazy" />
-                          <figcaption>{log.caption}</figcaption>
+                          <figcaption>
+                            {log.caption}
+                            {log.credit && (
+                              <span className="log-credit">
+                                Görsel: {log.credit.author} ·{' '}
+                                <a href={log.credit.licenseUrl || log.credit.source} target="_blank" rel="noopener noreferrer">
+                                  {log.credit.license}
+                                </a>{' '}
+                                ·{' '}
+                                <a href={log.credit.source} target="_blank" rel="noopener noreferrer">
+                                  Wikimedia Commons
+                                </a>
+                              </span>
+                            )}
+                          </figcaption>
                         </figure>
                       )}
                     </div>

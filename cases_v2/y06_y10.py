@@ -177,6 +177,8 @@ CASES = [
                     {
                         "text": "Yanaklardaki malar eritemi, ağız çevresi solukluğunu ve ekstremitelerdeki retiküler döküntüyü inceleyip bilinen hemolitik anemi veya gebe temasını sorgulamak",
                         "is_correct": True,
+                        "image": "assets/images/dokuntu_yanak_dantel.jpg",
+                        "image_caption": "Klinik görünüm (örnek görüntü): Yanaklarda parlak kırmızı eritem, gövde ve kollarda dantelvari döküntü",
                         "explanation": "Karakteristik iki evreli döküntü paterni klinik tanıyı yönlendirir; etkenin eritroid öncüllere tropizmi nedeniyle kronik hemolitik anemi ve ev içi gebelik teması mutlaka sorgulanmalıdır.",
                         "new_finding": "Vital Bulgular: Ateş 36.6°C, KTA 88/dk, SS 18/dk. Genel durum çok iyi. Her iki yanakta parlak kırmızı malar eritem, perioral solukluk ve ekstremite ekstansör yüzlerinde dantelvari (retiküler) makülopapüler döküntü mevcut. Orofarenks doğal, lenfadenopati veya organomegali yok. Bilinen kan hastalığı ve evde gebe teması yok.",
                     },
@@ -326,6 +328,8 @@ CASES = [
                     {
                         "text": "Yaşamsal bulgular, genel görünüm, ön fontanel, yumuşak damaktaki eritematöz papüller ve gövdedeki döküntünün basmakla solma özelliğini değerlendirmek",
                         "is_correct": True,
+                        "image": "assets/images/dokuntu_govde_pembe.jpg",
+                        "image_caption": "Klinik görünüm (örnek görüntü): Gövdede basmakla solan, küçük gül pembesi makülopapüler döküntü",
                         "explanation": "Üç günlük yüksek ateşin kriz şeklinde düşmesi, bebeğin aktif/huzurlu görünümü ve gövdeden başlayan basmakla solan makülopapüler döküntü karakteristik viral ekzantem seyrini gösterir.",
                         "new_finding": "Vital Bulgular: Ateş 36.5°C, KTA 115/dk, SS 26/dk. Bebek etrafa gülümsüyor, aktif. Ön fontanel normal bombelikte. Gövde, boyun ve sırt ağırlıklı, basmakla solan 2-5 mm çaplı gül pembesi makülopapüler döküntüler mevcut; peteşi/purpura ve kaşıntı yok. Yumuşak damakta hafif eritematöz papüller izlendi.",
                     },
@@ -475,6 +479,8 @@ CASES = [
                     {
                         "text": "Orofarenks ve bukkal mukozadaki ülserleri, avuç içi-ayak tabanı-gluteal vezikülleri, hidrasyon durumunu ve miyokloni/ataksi gibi nörolojik bulguları değerlendirmek",
                         "is_correct": True,
+                        "image": "assets/images/dokuntu_el_vezikul.jpg",
+                        "image_caption": "Klinik görünüm (örnek görüntü): Avuç içi ve parmaklarda eritem haleli, eliptik gri-beyaz veziküller",
                         "explanation": "Karakteristik oral ve akral vezikül dağılımı tanıyı yönlendirir; ağrılı yutma nedeniyle hidrasyon durumu ve nadir santral sinir sistemi tutulumu bulguları mutlaka kontrol edilmelidir.",
                         "new_finding": "Vital Bulgular: Ateş 37.9°C, KTA 116/dk, SS 24/dk. Dil, bukkal mukoza ve yumuşak damakta eritemli haleli 3-4 mm ağrılı vezikül ve ülserler mevcut. Avuç içlerinde, ayak tabanlarında ve gluteal bölgede eliptik gri-beyaz vezikülopapüler lezyonlar var. Ağız mukozası nemli, gözyaşı var, dehidratasyon yok. Nörolojik muayene doğal.",
                     },

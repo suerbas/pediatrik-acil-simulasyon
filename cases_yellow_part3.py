@@ -1056,6 +1056,9 @@ YELLOW_CASES_PART3 = [{'id': 'S21',
              'options': [{'text': 'Otoskopiyle timpanik membranı değerlendirmek, kulak arkasındaki kemik çıkıntıda '
                                   'ödem, eritem, hassasiyet ve sulkus silinmesini dikkatlice muayene etmek',
                           'is_correct': True,
+                          'image': 'assets/images/kulak_postaurikuler.jpg',
+                          'image_caption': 'Klinik görünüm (örnek görüntü): Kulak arkasında eritemli şişlik, sulkusun '
+                                           'silinmesi ve kulak kepçesinin öne itilmesi',
                           'explanation': 'Kulak arkası enfeksiyon bulguları ve kepçe protrüzyonu olan çocukta orta '
                                          'kulak zarı ve retroauriküler kemik çıkıntı eş zamanlı incelenmelidir.',
                           'new_finding': 'Vital Bulgular: Ateş 39.2°C, KTA 134/dk, SS 26/dk, SpO2 %98. Muayene: Sol '

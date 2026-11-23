@@ -256,6 +256,8 @@ CASES = [
                     {
                         "text": "Döküntünün dokusunu, dağılımını ve basmakla solmasını, ağız içini, dili, farenksi, boyun lenf nodlarını, el-ayakları ve perfüzyonu sistematik olarak değerlendirmek",
                         "is_correct": True,
+                        "image": "assets/images/dokuntu_sirt_zimpara.jpg",
+                        "image_caption": "Klinik görünüm (örnek görüntü): Sırtta yaygın, ince papüler, zımpara kâğıdı dokusunda kırmızı döküntü",
                         "explanation": "Döküntünün özellikleri (doku, dağılım, solma) ile ağız-dil bulguları ayırıcı tanının temelidir. Perfüzyon ve genel görünüm toksik tabloları dışlamak için gereklidir.",
                         "new_finding": "Vital Bulgular: Ateş 38.8°C, KTA 124/dk, SS 22/dk, SpO2 %99, TA 98/60 mmHg, KDZ 2 sn. Boyun, gövde ve kıvrım yerlerinde basmakla solan, zımpara kâğıdı dokusunda ince papüler kırmızı döküntü; koltuk altı ve dirsek kıvrımında koyu kırmızı çizgilenme. Ağız çevresi soluk, yanaklar kızarık. Dil kırmızı, papiller belirgin. Tonsiller 2+ hiperemik, damakta peteşiler. Bilateral hassas anterior servikal lenf nodları. Konjonktivit yok, dudaklar çatlak değil, el-ayakta ödem yok."
                     },
@@ -375,6 +377,8 @@ CASES = [
                     {
                         "text": "Çocuğu ve aileyi maskeyle hemen ayrı, kapalı bir odaya almak; hidrasyon, solunum, kulak, ağız içi ve göz bulgularını muayene etmek",
                         "is_correct": True,
+                        "image": "assets/images/agiz_bukkal_beyaz_nokta.jpg",
+                        "image_caption": "Ağız içi (örnek görüntü): Alt azı dişleri hizasında yanak mukozasında kırmızı zemin üzerinde beyaz noktalar",
                         "explanation": "Hava yoluyla bulaşan ateşli döküntülü hastalık şüphesinde ilk adım izolasyondur. Muayenede komplikasyonlar (pnömoni, otit, dehidratasyon, ensefalit) ve tanısal ağız bulguları aranır.",
                         "new_finding": "Vital Bulgular: Ateş 39.8°C, KTA 138/dk, SS 30/dk, SpO2 %97, KDZ 2 sn. Mukozalar hafif kuru, idrar yapıyor. Bilateral eksüdasız konjonktivit ve fotofobi. Yanak mukozasında alt azı dişleri hizasında kırmızı zemin üzerinde beyaz kum tanesi gibi noktalar. Yüz, kulak arkası, boyun ve gövdede birleşme eğilimli makülopapüler döküntü, el ve ayaklarda henüz yok. Akciğerlerde birkaç kaba ral, çekilme yok. Kulak zarları hafif hiperemik, bombe değil. Bilinç açık, ense sertliği yok."
                     },

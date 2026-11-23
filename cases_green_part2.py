@@ -546,6 +546,9 @@ GREEN_CASES_PART2 = [{'id': 'Y11',
              'options': [{'text': 'Hava yolu ve temas izolasyonu önlemleri alarak saçlı deri dahil tüm cildi, '
                                   'mukozaları, akciğer oskültasyonunu ve serebellar dengeyi muayene etmek',
                           'is_correct': True,
+                          'image': 'assets/images/dokuntu_govde_vezikul.jpg',
+                          'image_caption': 'Klinik görünüm (örnek görüntü): Gövdede farklı evrelerde (makül, papül, '
+                                           'vezikül, kabuk) dağınık lezyonlar',
                           'explanation': 'Yüksek bulaştırıcılığa sahip veziküler döküntülü hastalar bekleme salonundan '
                                          'derhal izole odaya alınmalı; lezyonların dağılımı/evreleri ile olası '
                                          'pulmoner, nörolojik ve sekonder bakteriyel deri komplikasyonları '

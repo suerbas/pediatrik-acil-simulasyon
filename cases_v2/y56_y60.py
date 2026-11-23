@@ -427,6 +427,8 @@ CASES = [
                     {
                         "text": "Havayolu açıklığını, tonsil ve uvula görünümünü, servikal lenf nodlarının yerini, karaciğer ve dalak boyutunu ve döküntünün özelliğini değerlendirmek",
                         "is_correct": True,
+                        "image": "assets/images/dokuntu_el_makulopapuler.jpg",
+                        "image_caption": "Klinik görünüm (örnek görüntü): Birleşme eğilimli makülopapüler döküntü (el içi)",
                         "explanation": "Lenf nodlarının ön veya arka zincirde olması, organomegali ve tonsil büyüklüğü ayırıcı tanıda ve havayolu riskinin değerlendirilmesinde belirleyicidir.",
                         "new_finding": "Vital Bulgular: Ateş 38.8°C, KTA 104/dk, SS 18/dk, SpO2 %99, TA 108/66 mmHg. Tonsiller 3+ hipertrofik, gri-beyaz eksüdalı, uvula orta hatta, stridor yok, ağzı rahat açıyor. Bilateral posterior servikal zincirde çok sayıda 1.5-2 cm hassas lenf nodu. Bilateral göz kapağı ödemi. Dalak kosta kenarını 3 cm geçiyor, karaciğer 2 cm palpabl. Gövde ve kollarda birleşme eğilimli makülopapüler döküntü, mukoza tutulumu yok."
                     },

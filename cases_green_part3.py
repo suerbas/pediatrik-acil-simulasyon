@@ -1262,6 +1262,9 @@ GREEN_CASES_PART3 = [{'id': 'Y21',
                          {'text': 'Vital bulguları kaydedip pnömatik otoskopi ile timpanik membranın rengi, pozisyonu, '
                                   'saydamlığı ve mobilitesini dikkatle değerlendirmek',
                           'is_correct': True,
+                          'image': 'assets/images/oto_seroz_efuzyon.jpg',
+                          'image_caption': 'Otoskopi (örnek görüntü): Bombeleşme ve hiperemi olmadan, zar arkasında '
+                                           'amber renkli sıvı birikimi',
                           'explanation': 'İşitme azlığı yakınmasında akut inflamasyon varlığını, zar arkasında sıvı '
                                          'toplanmasını ve zar mobilitesindeki kısıtlılığı saptamak için pnömatik '
                                          'otoskopi esastır.',

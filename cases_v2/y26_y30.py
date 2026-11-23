@@ -487,6 +487,8 @@ CASES = [
                     {
                         "text": "Vital bulguları kaydedip pnömatik otoskopi ile timpanik membranın rengi, pozisyonu, saydamlığı ve mobilitesini dikkatle değerlendirmek",
                         "is_correct": True,
+                        "image": "assets/images/oto_seroz_efuzyon.jpg",
+                        "image_caption": "Otoskopi (örnek görüntü): Bombeleşme ve hiperemi olmadan, zar arkasında amber renkli sıvı birikimi",
                         "explanation": "İşitme azlığı yakınmasında akut inflamasyon varlığını, zar arkasında sıvı toplanmasını ve zar mobilitesindeki kısıtlılığı saptamak için pnömatik otoskopi esastır.",
                         "new_finding": "Vital Bulgular: Ateş 36.6°C, KTA 90/dk, SS 22/dk, SpO2 %99. Orofarenks sakin. Otoskopide: Bilateral timpanik membranlar matlaşmış, retrakte görünümde, ışık refleksi silik; zar arkasında sarımsı sıvı birikimi ve hava kabarcıkları izlendi, bombeleşme veya hiperemi yok. Pnömatik otoskopide zar mobilitesi belirgin azalmış.",
                     },

@@ -798,6 +798,9 @@ GREEN_CASES_PART10 = [{'id': 'Y91',
              'options': [{'text': 'Kulak arkasını şişlik ve hassasiyet açısından incelemek, kulak kepçesini çekerek '
                                   'ağrıyı değerlendirmek, kanalı temizleyip zarı görmeye çalışmak',
                           'is_correct': True,
+                          'image': 'assets/images/kulak_otore.jpg',
+                          'image_caption': 'Klinik görünüm (örnek görüntü): Dış kulak yolundan dışarı taşan sarı '
+                                           'mukopürülan akıntı',
                           'explanation': 'Kulak kepçesini çekmekle ağrı dış kulak yolu kaynaklı akıntıyı, kulak arkası '
                                          'bulguları komplikasyonu gösterir. Akıntı silinince zar değerlendirilebilir.',
                           'new_finding': 'Ateş 37.9°C, genel durum iyi. Sol kulak yolunda kokusuz, sarı mukopürülan '
