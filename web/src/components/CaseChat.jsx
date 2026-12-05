@@ -20,6 +20,7 @@ const MODEL_NAMES = {
   'nvidia/nemotron-3-ultra-550b-a55b': 'Nemotron 3 Ultra',
   'nvidia/nemotron-3.5-super-vl': 'Nemotron 3.5 Super VL',
   'baidu/ernie-5.5-flash-preview': 'ERNIE 5.5 Flash',
+  'stealth/tinsel-alpha': 'Tinsel Alpha',
 }
 function modelLabel(id) {
   const base = id.replace(/:free$/, '')

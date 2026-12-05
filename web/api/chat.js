@@ -1,4 +1,4 @@
-// Vaka asistanı: önce Gemini/Gemma, yanıt alınamazsa OpenRouter (ERNIE, Gemma 4, Nemotron 3 Ultra).
+// Vaka asistanı: önce Gemini/Gemma, yanıt alınamazsa OpenRouter (Tinsel Alpha, ERNIE, Gemma 4, Nemotron 3 Ultra).
 // API anahtarları yalnızca sunucuda durur (Vercel ortam değişkenleri):
 //   GEMINI_API_KEY      (zorunlu)   — https://aistudio.google.com/apikey
 //   GEMINI_MODEL        (isteğe bağlı, varsayılan: gemini-flash-latest)
@@ -208,6 +208,7 @@ async function askGemini(system, messages) {
 
 // Gemini/Gemma zinciri başarısız olursa denenecek OpenRouter yedekleri (sırayla).
 const OPENROUTER_FALLBACKS = [
+  'stealth/tinsel-alpha',
   'baidu/ernie-5.5-flash-preview:free',
   'google/gemma-4-31b-it:free',
   'nvidia/nemotron-3-ultra-550b-a55b:free',
@@ -275,7 +276,7 @@ export async function POST(request) {
   const cards = pickGuidelines(caseId, `${recent} ${c.complaint}`, { finished: ctx.finished })
   const system = systemPrompt(ctx, cards)
 
-  // 1) Gemini / Gemma zinciri, 2) OpenRouter yedekleri (ERNIE -> Gemma 4 -> Nemotron 3 Ultra)
+  // 1) Gemini / Gemma zinciri, 2) OpenRouter yedekleri (Tinsel Alpha -> ERNIE -> Gemma 4 -> Nemotron 3 Ultra)
   try {
     const { text, model, skipped } = await askGemini(system, history)
     // skipped: atlanan modellerin hata özetleri (arayüzde gösterilmez, sorun giderme için)
