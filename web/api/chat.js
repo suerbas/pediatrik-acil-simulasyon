@@ -207,8 +207,9 @@ async function askGemini(system, messages) {
 }
 
 // Gemini/Gemma zinciri başarısız olursa denenecek OpenRouter yedekleri (sırayla).
+// OpenRouter tek istekte en fazla 3 model kabul eder; bu yüzden Tinsel Alpha ayrı bir istekle önce denenir.
+const OPENROUTER_FIRST = ['stealth/tinsel-alpha']
 const OPENROUTER_FALLBACKS = [
-  'stealth/tinsel-alpha',
   'baidu/ernie-5.5-flash-preview:free',
   'google/gemma-4-31b-it:free',
   'nvidia/nemotron-3-ultra-550b-a55b:free',
@@ -275,6 +276,7 @@ export async function POST(request) {
   const recent = history.filter((m) => m.role === 'user').slice(-2).map((m) => m.text).join(' ')
   const cards = pickGuidelines(caseId, `${recent} ${c.complaint}`, { finished: ctx.finished })
   const system = systemPrompt(ctx, cards)
+  const started = Date.now()
 
   // 1) Gemini / Gemma zinciri, 2) OpenRouter yedekleri (Tinsel Alpha -> ERNIE -> Gemma 4 -> Nemotron 3 Ultra)
   try {
@@ -283,8 +285,23 @@ export async function POST(request) {
     return json(200, { reply: text, provider: 'gemini', model, skipped })
   } catch (e) {
     try {
-      const { text, model } = await askOpenRouter(system, history, OPENROUTER_FALLBACKS, 22_000)
-      return json(200, { reply: text, provider: 'openrouter', model })
+      // Vercel'in 60 sn sınırı içinde kalan süre paylaştırılır
+      const left = () => Math.max(8_000, 56_000 - (Date.now() - started))
+      let first
+      try {
+        const { text, model } = await askOpenRouter(system, history, OPENROUTER_FIRST, Math.min(12_000, left()))
+        return json(200, { reply: text, provider: 'openrouter', model })
+      } catch (err) {
+        if (err.message === 'no-openrouter-key') throw err
+        first = err
+        console.error('[chat] Tinsel Alpha hatası', err.message)
+      }
+      try {
+        const { text, model } = await askOpenRouter(system, history, OPENROUTER_FALLBACKS, Math.min(22_000, left()))
+        return json(200, { reply: text, provider: 'openrouter', model })
+      } catch (err) {
+        throw new Error(`Tinsel: ${first.message} | ${err.message}`)
+      }
     } catch (e2) {
       if (e.code === 'no-key' && e2.message === 'no-openrouter-key')
         return json(503, { error: 'Vaka asistanı henüz yapılandırılmadı (API anahtarı eksik).' })
